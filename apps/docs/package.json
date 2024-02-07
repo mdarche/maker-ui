@@ -1,13 +1,13 @@
 {
   "private": true,
   "name": "docs",
-  "version": "1.2.0",
+  "version": "1.2.1",
   "author": "Mike Darche",
   "license": "MIT",
   "scripts": {
-    "dev": "next dev",
+    "dev": "node init && next dev",
     "lint": "next lint",
-    "build": "next build",
+    "build": "node init && next build",
     "postbuild": "next-sitemap",
     "next:start": "next start"
   },

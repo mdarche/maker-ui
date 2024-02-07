@@ -1,7 +1,7 @@
 {
   "name": "@maker-ui/hooks",
   "description": "Helpful hooks for client side React",
-  "version": "2.1.0",
+  "version": "2.1.1",
   "license": "Apache-2.0",
   "author": "Mike Darche <mike@newcreative.io>",
   "main": "dist/index.js",
@@ -16,8 +16,8 @@
     "dist/**"
   ],
   "scripts": {
-    "build": "tsup",
-    "start": "tsup --watch",
+    "build": "node init && tsup",
+    "start": "node init && tsup --watch",
     "lint": "TIMING=1 eslint src --fix",
     "clean": "rm -rf .turbo && rm -rf node_modules && rm -rf dist"
   },

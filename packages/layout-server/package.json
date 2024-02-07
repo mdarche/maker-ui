@@ -1,15 +1,15 @@
 {
   "name": "@maker-ui/layout-server",
   "description": "The fastest way to build themeable, responsive layouts in React",
-  "version": "2.1.0",
+  "version": "2.1.1",
   "license": "Apache-2.0",
   "author": "Mike Darche <mike@newcreative.io>",
   "main": "dist/index.js",
   "module": "dist/index.mjs",
   "types": "dist/index.d.ts",
   "scripts": {
-    "build": "tsup",
-    "start": "tsup --watch",
+    "build": "node init && tsup",
+    "start": "node init && tsup --watch",
     "lint": "eslint src",
     "clean": "rm -rf .turbo && rm -rf node_modules && rm -rf dist"
   },
