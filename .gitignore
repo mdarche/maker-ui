@@ -9,7 +9,6 @@ dist
 cache
 .npmrc
 .cache
-.env
 .next
 .turbo
 .vercel
@@ -19,8 +18,11 @@ packages/*/node_modules
 package-lock.json
 yarn-error.log
 .yarn-integrity
-.vscode/
 .npmrc.turbo
 store
 .store
 .pnpm
+branch_structure.json
+temp_auto_push.bat
+temp_interactive_push.bat
+config.bat

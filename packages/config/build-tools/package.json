@@ -11,8 +11,8 @@
     "dist/**"
   ],
   "scripts": {
-    "build": "tsup src/index.ts --minify --format esm,cjs --dts",
-    "start": "tsup src/index.ts --watch --format esm,cjs --dts",
+    "build": "node init && tsup src/index.ts --minify --format esm,cjs --dts",
+    "start": "node init && tsup src/index.ts --watch --format esm,cjs --dts",
     "clean": "rm -rf .turbo && rm -rf node_modules && rm -rf dist"
   },
   "dependencies": {

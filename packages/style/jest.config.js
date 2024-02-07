@@ -15,4 +15,4 @@ module.exports = {
     '^.+\\.(js|jsx)$': ['babel-jest'],
   },
   moduleFileExtensions: ['js', 'jsx', 'ts', 'tsx'],
-}
+};
